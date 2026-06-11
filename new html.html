@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Amazing Restaurant</title>
+    <style>
+        /* Page Background */
+        body {
+               background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.6)), url("hotel.jpg");
+            background-size: cover;
+            font-family: 'Arial, sans-serif';
+            background-attachment: fixed;            
+            color:white;
+            margin: 20px;
+          }  background-color: transparent;
+        h1 {
+            color:#fd1212;
+            text-align: center;
+            font-family: 'Arial', sans-serif;
+            padding: 10px;
+            border-radius: 8px;
+        }
+        h2 {
+            color: red;
+            font-family: 'Verdana', sans-serif;
+            margin-top: 20px;
+            display: inline-block;
+            padding: 5px 10px;
+            border-radius: 6px;
+        }
+
+        /* Table Styling */
+        table {
+            width: 80%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            background-color: deeppink
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        table th, table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+        table th {
+            background-color:skyblue;
+            color:white
+            font-weight: bold;
+        }
+        table tr:nth-child(even) {
+            background-color:deepblack
+        }
+        table tr:hover {
+            background-color:gray;
+        }
+
+        /* Form Styling */
+        form {
+            width: 350px;
+            margin: 30px auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            background-color: rgba(255,255,255,0.9);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+            color: #333;
+        }
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        button {
+            margin-top: 20px;
+            padding: 12px;
+            width: 100%;
+            background-color: skyblue;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 16px;
+        }
+        button:hover {
+            background-color: rgb(55, 0, 255);
+            color: white;
+        }
+
+       
+        p {
+            padding: 10px;
+            border-radius: 6px;
+            width: 80%;
+            margin: 10px auto;
+        }
+    </style>
+</head>
+<body>
+    <!-- Heading -->
+    <h1>WELCOME TO AMAZING RESTAURANT</h1>
+    
+    <p>Welcome to our hotel, where comfort meets exceptional taste. 
+        We are delighted to have you as our guest and promise you a memorable experience filled with warmth and hospitality.
+         Our meals are carefully prepared by skilled chefs using fresh ingredients to deliver rich flavors and satisfying dishes. 
+        From local delicacies to international cuisines, every bite is designed to delight your taste buds and make you feel truly at home.
+    </p>
+    
+
+
+
+    <!-- Hyperlink -->
+    <h3>Click the link below to visit</h2>
+    <p>
+        <a href="https://www.kfc.ke/en/menu">ondieki hotel</a> and learn more about our hotel.
+    </p>   
+
+    <!-- Image -->
+    <h2>Image of our hotel</h2>
+    <p style="text-align: left;">
+        <img src="C:\Users\User\OneDrive\Desktop\images.jpg" width="200" height="auto" alt="amazing restaurant photo">
+    </p>
+
+    <!-- Ordered list -->
+    <h2>How to place an order</h2>
+    <ol>
+        <li>Browse the restaurant menu and choose the meal you would like</li>
+        <li>Add your selected meals to your order or inform the waiter of your choice</li>
+        <li>Confirm your order and provide any special instructions if any</li>
+        <li>Make payments using the available payment options</li>
+        <li>Please wait for your order to be prepared and served</li>
+    </ol>
+
+    <!-- Unordered list -->
+    <h2>Some of the available meals are:</h2>
+    <ul>
+        <li>Grilled chicken</li>
+        <li>Beef burger</li>
+        <li>Vegetable Salad</li>
+        <li>Spaghetti Pasta</li>
+        <li>Fish and chips</li>
+    </ul>
+
+    <!-- Table -->
+    <h2>Our Menu</h2>
+    <table>
+        <tr>
+            <th>Food Type</th>
+            <th>Food Price</th>
+            <th>Sweet Description</th>
+        </tr>
+        <tr>
+            <td>Chocolate Cake</td>
+            <td>Ksh 150</td>
+            <td>Rich, moist layers with creamy frosting</td>
+        </tr>
+        <tr>
+            <td>Ice Cream Sundae</td>
+            <td>Ksh 150</td>
+            <td>Cool vanilla topped with caramel drizzle</td>
+        </tr>
+        <tr>
+            <td>Fruit Tart</td>
+            <td>Ksh 200</td>
+            <td>Fresh berries on a buttery crust</td>
+        </tr>
+    </table>
+
+    <!-- Order Form -->
+<h2>Place Your Order</h2>
+<form id="orderForm">
+    <label for="fullname">Full Name:</label>
+    <input type="text" id="fullname" name="fullname" required>
+
+    <label for="email">Personal Email Address:</label>
+    <input type="text" id="email" name="email" required>
+
+    <label for="contact">Contact Number:</label>
+    <input type="tel" id="contact" name="contact" required>
+
+    <label for="food">Food Type:</label>
+    <select id="food" name="food" required>
+        <option value="">--Select a meal--</option>
+        <option value="Grilled Chicken">Grilled Chicken</option>
+        <option value="Beef Burger">Beef Burger</option>
+        <option value="Vegetable Salad">Vegetable Salad</option>
+        <option value="Spaghetti Pasta">Spaghetti Pasta</option>
+        <option value="Fish and Chips">Fish and Chips</option>
+        <option value="Chocolate Cake">Chocolate Cake</option>
+        <option value="Ice Cream Sundae">Ice Cream Sundae</option>
+        <option value="Fruit Tart">Fruit Tart</option>
+    </select>
+
+    <label for="date">Date of Ordering:</label>
+    <input type="date" id="date" name="date" required>
+
+    <button type="submit">Submit Order</button>
+</form>
+
+
+<h2>Esteemed Customers</h2>
+<table id="customersTable" border="1" style="width:80%; margin:auto; border-collapse:collapse;">
+    <tr>
+        <th>Full Name</th>
+        <th>Email</th>
+        <th>Contact Number</th>
+        <th>Food Type</th>
+        <th>Date of Ordering</th>
+    </tr>
+</table>
+
+<script>
+document.getElementById("orderForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    let fullname = document.getElementById("fullname").value.trim();
+    let email = document.getElementById("email").value.trim();
+    let contact = document.getElementById("contact").value.trim();
+    let food = document.getElementById("food").value;
+    let date = document.getElementById("date").value;
+
+    
+    let orderDate = new Date(date);
+    let todayMidnight = new Date();
+    todayMidnight.setHours(0,0,0,0);
+
+        if (orderDate < todayMidnight) {
+        alert("Order date must be today or a future date.");
+        return;
+    }
+
+    
+    let emailPattern = /^[a-z0-9]+@[a-z0-9]+\.[a-z]{2,}$/;
+    if (!emailPattern.test(email)) {
+        alert("Email must contain only lowercase letters and numbers.");
+        return;
+    }
+
+    
+    let contactPattern = /^\d{10,}$/;
+    if (!contactPattern.test(contact)) {
+        alert("Contact number must have at least 10 digits.");
+        return;
+    }
+
+    
+    let nameParts = fullname.split(" ").filter(Boolean);
+    if (nameParts.length < 2) {
+        alert("Full name must contain at least two names.");
+        return;
+    }
+
+    // Add to Esteemed Customers table
+    let table = document.getElementById("customersTable");
+    let newRow = table.insertRow();
+    newRow.insertCell(0).innerText = fullname;
+    newRow.insertCell(1).innerText = email;
+    newRow.insertCell(2).innerText = contact;
+    newRow.insertCell(3).innerText = food;
+    newRow.insertCell(4).innerText = date;
+
+    // Reset form
+    document.getElementById("orderForm").reset();
+});
+</script>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>KAREN COMMUNITY LIBRARY</title>
+    <style>
+        body {
+            background-image: url('background.jpg'); /* Replace with your image file */
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        h1 {
+            color: red;
+            text-align: center;
+        }
+        h2 {
+            color: #2c3e50;
+            margin-top: 30px;
+        }
+        table {
+            width: 60%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+        table th, table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+        table th {
+            background-color: #34495e;
+            color: white;
+        }
+        table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        form {
+            width: 60%;
+            margin: 20px auto;
+            padding: 20px;
+            background: rgba(255,255,255,0.9);
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+        form label {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 5px;
+        }
+        form input[type="text"],
+        form input[type="email"],
+        form input[type="date"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        form input[type="submit"] {
+            background-color: #34495e;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        form input[type="submit"]:hover {
+            background-color: #2c3e50;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome to Karen community Library</h1>
+
+    <p>
+        Welcome to our community library where knowledge meets learning.
+        We offer books,digital resources and a quiet place to study.
+        Join us and enjoy learning with others.
+    </p>
+
+    <h2>Click the lick</h2>
+    <p>
+        visit 
+        <a href="https://www.knls.ac.ke/">Kenya National Library Service</a>
+        to learn more about our library.
+    </p>
+
+    <h2>Image of the library</h2>
+    <img src="C:\Users\User\OneDrive\Desktop\download.jpg" width="200" height="auto" alt="Community library image">
+
+    <h2>How to become a member of our library</h2>
+    <ol>
+        <li>Visit our library or our website</li>
+        <li>Fill in the registration form</li>
+        <li>Submit your details</li>
+        <li>Receive your membership card</li>
+    </ol>
+
+    <h2>Services that we offer</h2>
+    <ul>
+        <li>book borrowing and lending</li>
+        <li>Study space</li>
+        <li>Access to internet</li>
+        <li>Workshops</li>
+    </ul>
+
+    <h2>Opening days and hours</h2>
+
+    <table>
+        <tr>
+            <th>Day</th>
+            <th>Opening</th>
+            <th>Closing</th>
+        </tr>
+        <tr>
+            <td>Monday</td>
+            <td>8am</td>
+            <td>9pm</td>
+        </tr>
+        <tr>
+            <td>Wednesday</td>
+            <td>8am</td>
+            <td>9pm</td>
+        </tr>
+        <tr>
+            <td>Friday</td>
+            <td>8am</td>
+            <td>9pm</td>
+        </tr>
+    </table>
+
+    <!-- NEW FORM SECTION -->
+    <h2>Library Book Borrowing Form</h2>
+
+    <form>
+        <label>ID No:</label>
+        <input type="text" name="idno" required>
+
+        <label>Full Names:</label>
+        <input type="text" name="fullname" required>
+
+        <label>Membership Number:</label>
+        <input type="text" name="membership" required>
+
+        <label>Personal Email:</label>
+        <input type="email" name="email" required>
+
+        <label>Date Borrowed:</label>
+        <input type="date" name="dateborrowed" required>
+
+        <label>Type of Book Borrowed:</label>
+        <input type="text" name="booktype" required>
+
+        <input type="submit" value="Submit">
+    </form>
+
+</body>
+</html>
+
+
